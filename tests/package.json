@@ -1,0 +1,41 @@
+{
+  "name": "task-039-tests",
+  "version": "1.0.0",
+  "description": "Test suite for CONTRIBUTING.md validation",
+  "main": "contributing.test.js",
+  "scripts": {
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "test:contributing": "jest contributing.test.js",
+    "validate": "../tests/validate_contributing.sh",
+    "test:all": "npm run validate && npm test"
+  },
+  "keywords": [
+    "testing",
+    "documentation",
+    "contributing",
+    "validation"
+  ],
+  "author": "task-039 contributors",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.0.0"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "testMatch": [
+      "**/*.test.js"
+    ],
+    "collectCoverageFrom": [
+      "**/*.js",
+      "!**/node_modules/**",
+      "!**/coverage/**"
+    ],
+    "coverageReporters": [
+      "text",
+      "lcov",
+      "html"
+    ]
+  }
+}

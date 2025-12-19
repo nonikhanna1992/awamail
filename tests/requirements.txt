@@ -1,0 +1,25 @@
+# Python dependencies for CONTRIBUTING.md test suite
+# Install with: pip install -r requirements.txt
+
+# Core testing framework
+pytest>=7.0.0
+
+# Enhanced test output and coverage
+pytest-cov>=4.0.0
+pytest-html>=3.1.0
+
+# Optional: For more advanced testing features
+pytest-xdist>=2.5.0  # Parallel test execution
+pytest-mock>=3.10.0  # Mocking support
+
+# Optional: For linting and code quality
+flake8>=6.0.0
+black>=22.0.0
+
+# Optional: For markdown processing and validation
+markdown>=3.4.0
+beautifulsoup4>=4.11.0  # For HTML parsing if needed
+
+# Development dependencies (optional)
+ipython>=8.0.0  # Interactive debugging
+pdbpp>=0.10.0   # Enhanced debugger
